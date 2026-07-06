@@ -1,0 +1,6 @@
+django
+openai-whisper
+google-generativeai
+pydub
+fpdf
+python-dotenv
